@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat:400,600,700' rel='stylesheet'>
+  <script>
+    if (localStorage.getItem('terratrail-theme') === 'dark') {
+      document.documentElement.classList.add('dark-mode');
+    }
+  </script>
+  <link rel="stylesheet" href="styles/style.css">
+  <title>HOME</title>
+</head>
+
+<body>
+  
+  <!--NAVIGATION BAR-->
+  <header>
+    
+    <nav class="navi-bar" >
+      <a href="index.html" id="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/>
+        </svg>
+        <span>TERRATRAIL</span>
+      </a>
+
+      <a href="index.html" >Home</a>
+      <a href="destinations.html" >Destinations</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="media.html" >Media</a>
+      <a href="booking.html" >Book Now</a>
+    </nav>
+    
+  </header>
+  <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark Mode">🌙 </button>
+  
+  
+  <main>
+    
+    <!--INTRODUCTION-->
+    <section class="intro">
+      
+      <div id="hero" >
+        
+        <div class="hero-logo">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+            <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/>
+          </svg>
+          <h1 id="agency-name">TerraTrail Expeditions</h1>
+        </div>
+    
+        <p id="slogan">Beyond the Map, Into the Moment.</p>
+    
+        <div class="hero-buttons">
+          <a href="destinations.html" class="hero-btn primary">Explore Destinations</a>
+          <a href="booking.html" class="hero-btn secondary">Book Now</a>
+        </div>
+        
+     </div>
+
+      <div id="intro-desc">
+        <p>TerraTrail Expeditions connects curious travellers with the world's most extraordinary landscapes and cultures. Whether its trekking the Inca Trail to Machu Picchu, thrills in Queenstown, or witnessing the Great Migration across the Serengeti, our curated packages bring you closer to unforgettable experiences with trusted local guides.</p>
+      </div>
+      
+    </section>
+    
+    
+    <!--POPULAR DESTINATIONS-->
+    <section class="popular" >
+      
+      <h2>Best Sellers:</h2>
+      
+      <div class="popular-dest" >
+        
+        <a href="booking.html?dest=kyoto" class="popular-loc">
+          <span class="discount-badge">15% OFF!</span>
+          <div id="popular-title"><h4>Kyoto</h4></div>
+          <div id="popular-img"><img src="assets/images/Kyoto_alt.png" alt="kyoto alt img" ></div>
+          <div id="popular-rating"><span class="stars" style="--rating: 98%;" aria-label="4.9 out of 5 stars"></span></div>
+          <div id="popular-price">
+            <del>$1,400 – $2,200</del> 
+            <span class="new-price">$1,190 – $1,870</span>
+          </div>
+        </a>
+        
+        <a href="booking.html?dest=amalfi" class="popular-loc">
+          <span class="discount-badge">15% OFF!</span>
+          <div id="popular-title"><h4>Amalfi Coast</h4></div>
+          <div id="popular-img"><img src="assets/images/Amalfi_alt.png" alt="amalfi alt img" ></div>
+          <div id="popular-rating"><span class="stars" style="--rating: 96%;" aria-label="4.8 out of 5 stars"></span></div>
+          <div id="popular-price">
+            <del>$1,800 – $3,000</del> 
+            <span class="new-price">$1,530 – $2,550</span>
+          </div>
+        </a>
+        
+        <a href="booking.html?dest=cusco%26machu" class="popular-loc">
+          <span class="discount-badge">15% OFF!</span>
+          <div id="popular-title2"><h4>Cusco & Machu Picchu</h4></div>
+          <div id="popular-img"><img src="assets/images/Cusco_alt.png" alt="cusco alt img" ></div>
+          <div id="popular-rating"><span class="stars" style="--rating: 98%;" aria-label="4.9 out of 5 stars"></span></div>
+          <div id="popular-price">
+            <del>$1,200 – $2,000</del> 
+            <span class="new-price">$1,020 – $1,700</span>
+          </div>
+        </a>
+
+        
+      </div>
+      
+    </section>
+    
+    
+  </main>
+  
+  
+  <footer>
+    
+    <!--MINI NAVIGATION-->
+    <div id="mini-navbar">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="destinations.html" >Destinations</a></li>
+        <li><a href="gallery.html" >Gallery</a></li>
+        <li><a href="media.html" >Media</a></li>
+        <li><a href="booking.html" >Book Now</a></li>
+      </ul>
+    </div>
+    
+    <!--CONTACTS-->
+    <div id="contacts">
+      <p>Contact: hello@terratrailexp.com | +960 330-1234</p>
+      <p>&copy; 2026 TerraTrail Expeditions. All rights reserved.</p>
+    </div>
+    
+  </footer>
+  
+  
+  <script src="scripts/script.js"></script>
+  
+</body>
+
+</html>

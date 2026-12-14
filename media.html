@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat:400,600,700' rel='stylesheet'>
+  <script>
+    if (localStorage.getItem('terratrail-theme') === 'dark') {
+      document.documentElement.classList.add('dark-mode');
+    }
+  </script>
+  <link rel="stylesheet" href="styles/style.css">
+  <title>MEDIA</title>
+</head>
+
+<body>
+  
+  <!--NAVIGATION BAR-->
+  <header>
+    
+    <nav class="navi-bar" >
+      <a href="index.html" id="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/>
+        </svg>
+        <span>TERRATRAIL</span>
+      </a>
+      <a href="index.html" >Home</a>
+      <a href="destinations.html" >Destinations</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="media.html" >Media</a>
+      <a href="booking.html" >Book Now</a>
+    </nav>
+    
+  </header>
+  <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark Mode">🌙 </button>
+  
+  
+  <main>
+    <h1 class="page-title">Travel Sounds &amp; Adventure Reels</h1>
+    <p class="page-subtitle">Immerse yourself in the sights and sounds of our global expeditions.</p>
+  
+    <!-- 1. TRAVEL AUDIO CLIP -->
+    <section class="audio">
+      <h2>Ambient Nature Sounds: Ocean Waves</h2>
+      <p>Press play to unwind with relaxing coastal waves before your next expedition.</p>
+      <audio controls>
+        <source src="assets/audios/Ocean.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+  
+    <!-- 2. TRAVEL VIDEO -->
+    <section class="video">
+      <h2>Featured Expedition Reel: Nature &amp; Adventure</h2>
+      <p>Explore breathtaking landscapes, iconic landmarks, and outdoor adventures across our top destinations.</p>
+      <video controls poster="assets/images/Hero_1.png">
+        <source src="assets/videos/nature.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  
+  
+  <footer>
+    
+    <div id="mini-navbar">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="destinations.html" >Destinations</a></li>
+        <li><a href="gallery.html" >Gallery</a></li>
+        <li><a href="media.html" >Media</a></li>
+        <li><a href="booking.html" >Book Now</a></li>
+      </ul>
+    </div>
+    
+    <div id="contacts">
+      <p>Contact: hello@terratrailexp.com | +960 330-1234</p>
+      <p>&copy; 2026 TerraTrail Expeditions. All rights reserved.</p>
+    </div>
+    
+  </footer>
+  
+  <script src="scripts/script.js"></script>
+  
+</body>
+
+</html>

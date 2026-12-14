@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat:400,600,700' rel='stylesheet'>
+  <script>
+    if (localStorage.getItem('terratrail-theme') === 'dark') {
+      document.documentElement.classList.add('dark-mode');
+    }
+  </script>
+  <link rel="stylesheet" href="styles/style.css">
+  <title>GALLERY</title>
+</head>
+
+<body>
+  
+  <!--NAVIGATION BAR-->
+  <header>
+    
+    <nav class="navi-bar" >
+      <a href="index.html"  id="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/>
+        </svg>
+        <span>TERRATRAIL</span>
+      </a>
+      <a href="index.html" >Home</a>
+      <a href="destinations.html" >Destinations</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="media.html" >Media</a>
+      <a href="booking.html" >Book Now</a>
+    </nav>
+    
+  </header>
+  
+  <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark Mode">🌙</button>
+  
+  <main>
+    <h1 class="page-title">Expedition Photo Gallery</h1>
+    <p class="page-subtitle">Snapshots from our favorite trails, coasts, and ancient wonders around the globe.</p>
+  
+    <section class="gallery">
+      <figure class="gallery-item">
+        <img src="assets/images/Kyoto-Gallery.png" alt="blank">
+        <figcaption>Alt — Kyoto, Japan</figcaption>
+      </figure>
+  
+      <figure class="gallery-item">
+        <img src="assets/images/Amalfi-Gallery.png" alt="blank">
+        <figcaption>Alt — Amalfi Coast, Italy</figcaption>
+      </figure>
+  
+      <figure class="gallery-item">
+        <img src="assets/images/Cusco-Gallery.png" alt="blank">
+        <figcaption>Alt — Machu Picchu, Peru</figcaption>
+      </figure>
+  
+      <figure class="gallery-item">
+        <img src="assets/images/Serengeti-Gallery.png" alt="blank">
+        <figcaption>Alt — Serengeti, Tanzania</figcaption>
+      </figure>
+  
+      <figure class="gallery-item">
+        <img src="assets/images/Banff-Gallery.png" alt="blank">
+        <figcaption>Alt — Banff National Park, Canada</figcaption>
+      </figure>
+  
+      <figure class="gallery-item">
+        <img src="assets/images/Queenstown-Gallery.png" alt="blank">
+        <figcaption>Alt — Queenstown, New Zealand</figcaption>
+      </figure>
+      
+      <figure class="gallery-item">
+        <img src="assets/images/Petra-Gallery.png" alt="blank">
+        <figcaption>Alt — Petra & Wadi</figcaption>
+      </figure>
+      
+    </section>
+  </main>
+
+  
+  
+  
+  <footer>
+    
+    <div id="mini-navbar">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="destinations.html" >Destinations</a></li>
+        <li><a href="gallery.html" >Gallery</a></li>
+        <li><a href="media.html" >Media</a></li>
+        <li><a href="booking.html" >Book Now</a></li>
+      </ul>
+    </div>
+    
+    <div id="contacts">
+      <p>Contact: hello@terratrailexp.com | +960 330-1234</p>
+      <p>&copy; 2026 TerraTrail Expeditions. All rights reserved.</p>
+    </div>
+    
+  </footer>
+  
+  
+  <script src="scripts/script.js"></script>
+  
+</body>
+
+</html>
