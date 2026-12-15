@@ -50,6 +50,22 @@ html.dark-mode #form textarea:focus {
   background-color: #131d1a;
 }
 
+/* Keep footer a deep forest-dark shade in dark mode */
+html.dark-mode footer {
+  background-color: #131d1a;
+  border-top: 1px solid var(--border);
+}
+
+/* Match footer mini-navbar links to the #contacts info color */
+html.dark-mode #mini-navbar a {
+  color: #a3b1ae;
+}
+
+html.dark-mode #mini-navbar a:hover {
+  color: var(--accent);
+}
+
+
 /* =========================================
    FLOATING STICKY DARK MODE TOGGLE
    ========================================= */
