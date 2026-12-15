@@ -816,7 +816,6 @@ color: #a3b1ae;
     justify-content: center;
   }
 
-  /* Put the logo on its own clean centered top row on mobile */
   .navi-bar #logo {
     width: 100%;
     justify-content: center;
@@ -825,7 +824,6 @@ color: #a3b1ae;
     font-size: 1.05rem;
   }
 
-  /* Make nav links slightly more compact so they fit cleanly on mobile */
   .navi-bar a {
     font-size: 0.85rem;
     padding: 0.35rem 0.6rem;
@@ -835,21 +833,39 @@ color: #a3b1ae;
     padding: 0.4rem 0.85rem;
   }
 
-  /* Keep the floating dark mode button just below the 2-row mobile navbar */
+  /* Keep dark mode toggle visible above header layer & cleanly below navbar */
   #theme-toggle {
-    top: 105px;
+    top: 122px;
     right: 14px;
     width: 42px;
     height: 42px;
+    z-index: 101;
   }
 
-  #agency-name {
-    font-size: 1.9rem;
+  /* Scale down Hero Logo, Title, and Slogan cleanly for mobile portrait */
+  #hero {
+    min-height: 360px;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .hero-logo svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  #hero #agency-name {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+
+  #hero #slogan {
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
   }
 
   .form-page,
   .location,
   .intro {
-    padding: 1.5rem;
+    padding: 1.25rem;
   }
 }
